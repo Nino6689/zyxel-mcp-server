@@ -1,0 +1,59 @@
+{
+  "name": "zyxel-mcp-server",
+  "version": "1.0.0",
+  "description": "A comprehensive Model Context Protocol server for Zyxel switch CLI commands, enabling AI applications to interact with Zyxel switches for network configuration, monitoring, and management operations.",
+  "main": "dist/index.js",
+  "bin": {
+    "zyxel-mcp-server": "dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "zyxel",
+    "switch",
+    "network",
+    "cli",
+    "automation",
+    "typescript",
+    "gs1920",
+    "gs1900",
+    "xgs1930",
+    "xgs2220"
+  ],
+  "author": "Zyxel MCP Server Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/zyxel-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/zyxel-mcp-server/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/zyxel-mcp-server#readme",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}

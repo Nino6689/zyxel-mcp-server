@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "zyxel-mcp-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/Volumes/Dev Drive/CODING/ZyxelMCP"
+    }
+  }
+}
